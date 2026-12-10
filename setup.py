@@ -1,15 +1,15 @@
 from setuptools import setup, find_packages
 
 setup(
-    name="mStock-TradingApi-B",
+    name="MAPS-TradingApi-B",
     version="1.0.0",
     author="Mirae Asset Capital Markets (India) Private Limited",
-    description="A Python SDK for Connecting to mStock Trading API and Streaming API",
+    description="A Python SDK for Connecting to MAPS Trading API and Streaming API",
     long_description=open("README.md").read(),
     long_description_content_type="text/markdown",
-    url="https://github.com/MiraeAsset-mStock/pytradingapi-typeB",
+    url="https://github.com/MiraeAsset-MAPS/pytradingapi-typeB",
     packages=find_packages(),
-    package_dir={'mStock-TradingApi-B': 'tradingapi_b'},
+    package_dir={'MAPS-TradingApi-B': 'tradingapi_b'},
     install_requires=[
         "autobahn", 
         "requests",

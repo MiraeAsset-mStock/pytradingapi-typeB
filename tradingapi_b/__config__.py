@@ -1,5 +1,5 @@
 API_KEY="ENTER_YOUR_API_KEY_HERE"
-default_root_uri= "https://api.mstock.trade/"
+default_root_uri= "https://api.miraeassetmaps.in/"
 routes= {
         "login":"openapi/typeb/connect/login",
         "generate_session":"openapi/typeb/session/token",
@@ -32,4 +32,4 @@ routes= {
         "option_chain_data":"openapi/typeb/GetOptionChain/{exchange_id}/{expiry}/{token}", 
         "logout":"openapi/typeb/logout" 
     }
-mticker_url="wss://ws.mstock.trade"
+mticker_url="wss://ws.miraeassetmaps.in"
